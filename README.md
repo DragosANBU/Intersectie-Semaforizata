@@ -1,4 +1,4 @@
-\# Intersecție semaforizată cu trecere de pietoni
+# Intersecție semaforizată cu trecere de pietoni
 
 
 
@@ -6,56 +6,56 @@ Proiect realizat în cadrul facultății, utilizând placa NUCLEO-F401RE, STM32C
 
 
 
-\## Funcționalități
+## Funcționalități
 
 
 
-\- Ciclu automat: verde (10s), galben (2s), roșu (6s).
+- Ciclu automat: verde (10s), galben (2s), roșu (6s).
 
-\- Trecere la roșu după o secundă de la detectarea apăsării butonului în timpul culorii verzi.
+- Trecere la roșu după o secundă de la detectarea apăsării butonului în timpul culorii verzi.
 
-\- Înregistrarea evenimentelor prin UART.
+- Înregistrarea evenimentelor prin UART.
 
-\- LED Alive cu schimbarea stării la fiecare 500 ms.
-
-
-
-\## Task-uri FreeRTOS
+- LED Alive cu schimbarea stării la fiecare 500 ms.
 
 
 
-\- \*\*Task\_Semafor\*\* – controlează culorile semaforului.
-
-\- \*\*Task\_Buton\_Pietoni\*\* – detectează apăsarea butonului.
-
-\- \*\*Task\_Istoric\*\* – transmite evenimentele către terminal prin UART.
-
-\- \*\*Task\_Status\*\* – semnalizează funcționarea sistemului.
+## Task-uri FreeRTOS
 
 
 
-\## Obiecte RTOS utilizate
+- **Task_Semafor** – controlează culorile semaforului.
+
+- **Task_Buton_Pietoni** – detectează apăsarea butonului.
+
+- **Task_Istoric** – transmite evenimentele către terminal prin UART.
+
+- **Task_Status** – semnalizează funcționarea sistemului.
 
 
 
-\- Semafor binar pentru sincronizarea task-urilor.
-
-\- Coadă de mesaje pentru transmiterea evenimentelor.
+## Obiecte RTOS utilizate
 
 
 
-\## Autori
+- Semafor binar pentru sincronizarea task-urilor.
+
+- Coadă de mesaje pentru transmiterea evenimentelor.
 
 
 
-\- Draga Dragos-Florin
+## Autori
 
-\- Raicu Rares
+
+
+- Draga Dragos-Florin
+
+- Raicu Rares
 
 
 ### Cadru didactic coordonator
 
-\- Bogdanel-Cristian Dragan
+- Bogdanel-Cristian Dragan
 
 
 Universitatea din Craiova – Facultatea de Automatică, Calculatoare și Electronică, 2026.
